@@ -8,7 +8,7 @@ agents eyes for Windows desktop UI: the accessibility tree for structure,
 `PrintWindow` for pixels, and numbered Set-of-Mark badges so a model answers
 "click 7" instead of guessing coordinates.
 
-**Stack:** Python · C# / .NET · TypeScript · PostgreSQL · Docker
+**Stack:** Python · C# / .NET · JavaScript · PostgreSQL · Docker
 
 #### Projects
 
