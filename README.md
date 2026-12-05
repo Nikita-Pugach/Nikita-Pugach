@@ -1,6 +1,6 @@
 ### Nikita Pugach
 
-Python / .NET / JavaScript developer. I build small tools and measure what they
+Python / JavaScript developer. I build small tools and measure what they
 actually do.
 
 #### Projects
@@ -12,4 +12,4 @@ actually do.
 | **[TravelGuide](https://github.com/Nikita-Pugach/TravelGuide)** | Travel booking app. ASP.NET Core (.NET 9), roles, admin panel, tests. |
 | **[EJ gradebook](https://github.com/Goldie228/multitenant-gradebook)** | Multi-tenant gradebook platform, backend and frontend. |
 
-**Stack:** Python / C# .NET / JavaScript / PostgreSQL / Docker
+**Stack:** Python (FastAPI) / JavaScript / C# (.NET) / PostgreSQL / SQLite / Docker
